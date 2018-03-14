@@ -1,3 +1,9 @@
 Welcome to the g_hashcodes wiki!
 
+# Many attemps for having satisfaction
+
 ![](https://github.com/kobr4/g_hashcodes/blob/master/IMG_20180301_174827.jpg)
+![](https://github.com/kobr4/g_hashcodes/blob/master/IMG_20180301_180800.jpg)
+![](https://github.com/kobr4/g_hashcodes/blob/master/IMG_20180301_174846.jpg)
+![](https://github.com/kobr4/g_hashcodes/blob/master/IMG_20180301_183958.jpg)
+
